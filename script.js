@@ -19,6 +19,7 @@ function randomColor() {
     return "rgb(" + red + ", " + green + ", " + blue + ")";
 }
 
+
 // Generate six random colours
 function generateColors() {
     let arr = [];
@@ -29,6 +30,7 @@ function generateColors() {
 
     return arr;
 }
+
 
 // Start a new round
 function resetGame() {
@@ -43,6 +45,8 @@ function resetGame() {
     message.textContent = "";
 
     resetButton.textContent = "NEW COLOURS!";
+
+
 
     // Apply colours to squares
     squares.forEach(function(square, index) {
@@ -65,7 +69,7 @@ squares.forEach(function(square) {
 
         if (clickedColor === pickedColor) {
 
-            message.textContent = "CORRECT! 🎉";
+            message.textContent = "CORRECT!";
 
             score += 10;
 
